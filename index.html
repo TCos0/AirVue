@@ -402,12 +402,19 @@
       position: fixed;
       bottom: calc(42px + var(--safe-b));
       left: 50%;
-      transform: translateX(-53%);
+      transform: translateX(-50%);
       z-index: 200;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 9px;
+      padding: 12px 22px 10px;
+      border-radius: var(--radius);
+      background: rgba(0, 0, 0, 0.5);
+      border: 1px solid var(--glass-border);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.5);
       pointer-events: none;
       transition: opacity 0.4s ease;
     }
@@ -417,8 +424,9 @@
       font-weight: 600;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.85);
+      color: rgba(255, 255, 255, 0.92);
       white-space: nowrap;
+      margin-right: -0.22em; /* cancel trailing letter-spacing so text centres in the box */
     }
     #copyright {
       position: fixed;
@@ -560,7 +568,7 @@
       .contact-label { min-width: 9.4em; font-size: 10px; letter-spacing: 0.1em; }
       .contact-value { font-size: clamp(13.5px, 3.8vw, 15px); }
 
-      #scroll-cue { bottom: calc(44px + var(--safe-b)); transform: translateX(-50%); gap: 6px; }
+      #scroll-cue { bottom: calc(44px + var(--safe-b)); transform: translateX(-50%); gap: 6px; padding: 10px 16px 8px; }
       #scroll-cue span { font-size: 12.5px; letter-spacing: 0.2em; }
       #scroll-cue .chevron { width: 30px; height: 18px; }
       #copyright {
@@ -611,7 +619,7 @@
       .contact-label { min-width: 8.6em; font-size: 9.5px; letter-spacing: 0.1em; }
       .contact-arrow { display: none; }
       .contact-value { font-size: 13.5px; }
-      #scroll-cue { bottom: calc(22px + var(--safe-b)); }
+      #scroll-cue { bottom: calc(22px + var(--safe-b)); padding: 7px 14px 6px; gap: 4px; }
       #scroll-cue span { font-size: 11px; }
       #scroll-cue .chevron { width: 28px; height: 17px; }
       #copyright {
